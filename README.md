@@ -4,7 +4,7 @@ I'm a **full-stack developer** working mainly with TypeScript, Next.js, and Supa
 
 ## 🚀 Selected projects
 
-- **[VinTrace](https://vintrace.vercel.app/)** — A digital service log for car enthusiasts. Track maintenance, store invoices, and document restorations on a timeline for each car.
+- **[VinTrace](https://github.com/raaaton/VinTrace)**, [website](https://vintrace.vercel.app/) — A digital service log for car enthusiasts. Track maintenance, store invoices, and document restorations on a timeline for each car.
 - **[Kavi](https://github.com/raaaton/Kavi)** — Create and review flashcards offline on your iPhone. No account required.
 - **[Reps](https://github.com/raaaton/Reps)** — Plan workouts, log sets, and track your progress toward calisthenics skills like the front lever.
 
