@@ -1,23 +1,17 @@
-# Hi, I'm Raton! 👋
+# Hi, I'm Raton 👋
 
-## 🦝 About Me:
-🌱 I’m currently learning 🔺 Next.js & ⚡ Supabase
+I'm a **full-stack developer** working mainly with TypeScript, Next.js, and Supabase. I also build native iOS apps in Swift.
 
-## 🚀 Current Project:
-I am currently building **[VinTrace](https://github.com/raaaton/vintrace)**. Feel free to check the progress!
-> A full-stack vehicle tracking platform leveraging Next.js and Supabase to manage automotive history.
+## 🦝 Selected projects
 
-## 💼 Portfolio:
-You can visit my portfolio [here](https://raton-portfolio.vercel.app/)! Here's the GitHub repo for it [here](https://github.com/raaaton/portfolio). But it's a bit deprecated I'm working on it.
+- **[VinTrace](https://vintrace.vercel.app/)** — A digital service log for car enthusiasts. Track maintenance, store invoices, and document restorations on a timeline for each car. [Source code](https://github.com/raaaton/VinTrace)
+- **[Kavi](https://github.com/raaaton/Kavi)** — Create and review flashcards offline on your iPhone. No account required.
+- **[Reps](https://github.com/raaaton/Reps)** — Plan workouts, log sets, and track your progress toward calisthenics skills like the front lever.
 
-## 💻 My Stack:
-![HTML](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript)
-![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs)
-![Supabase](https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase)
-![Tailwind](https://img.shields.io/badge/Tailwind-111111?style=for-the-badge&logo=tailwindcss)
+## 🛠️ My stack
 
-## 🌐 Let's work together:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pranolouis@gmail.com) 
+**Frontend** · TypeScript, React, Next.js, Tailwind CSS  
+**Backend & database** · Next.js, Supabase, PostgreSQL  
+**iOS** · Swift, SwiftUI, SwiftData
+
+[Get in touch](mailto:pranolouis@gmail.com)
